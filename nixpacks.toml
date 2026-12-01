@@ -2,7 +2,9 @@
 nixPkgs = ["nginx"]
 
 [phases.build]
-cmds = ["chmod -R a+rX /app"]
+cmds = ["echo 'Static site - no build required'"]
 
 [start]
-cmd = "nginx -c /app/nginx.conf"
+# Files uploaded via `railway up` keep local (owner-only) permissions;
+# nginx workers run as nobody, so make everything readable before starting.
+cmd = "chmod -R a+rX /app && nginx -c /app/nginx.conf"
