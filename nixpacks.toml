@@ -2,7 +2,7 @@
 nixPkgs = ["nginx"]
 
 [phases.build]
-cmds = ["echo 'Static site - no build required'"]
+cmds = ["chmod -R a+rX /app"]
 
 [start]
 cmd = "nginx -c /app/nginx.conf"
