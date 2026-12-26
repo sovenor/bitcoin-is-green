@@ -26,7 +26,7 @@ Despite what you may have heard, Bitcoin is the greenest industry on Earth! This
 ## 🛠️ Technology Stack
 
 - **Frontend**: HTML5, CSS3, JavaScript
-- **Styling**: Custom CSS with Adobe Fonts (Typekit)
+- **Styling**: Custom CSS with self-hosted Figtree (SIL Open Font License)
 - **Deployment**: Nginx with Nixpacks configuration
 - **Analytics**: Privacy-focused microanalytics.io
 - **Assets**: Optimized images and comprehensive favicon set
